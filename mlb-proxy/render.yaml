@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: mlb-statcast-proxy
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: SPORTSDATA_KEY
+        sync: false
